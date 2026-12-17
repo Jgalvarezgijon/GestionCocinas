@@ -4,29 +4,27 @@ Thumbs.db
 desktop.ini
 
 # ---------- Android Studio / Gradle ----------
-mobile/.gradle/
-mobile/build/
-mobile/local.properties
-mobile/.idea/
-mobile/*.iml
-mobile/captures/
-mobile/.externalNativeBuild/
-mobile/.cxx/
-mobile/app/build/
-mobile/app/release/
+Mobile/**/.gradle/
+Mobile/**/build/
+Mobile/**/local.properties
+Mobile/**/.idea/
+Mobile/**/*.iml
+Mobile/**/captures/
+Mobile/**/.externalNativeBuild/
+Mobile/**/.cxx/
 *.jks
 *.keystore
 keystore.properties
 
 # ---------- Eclipse / Java / JavaFX ----------
-desktop/bin/
-desktop/target/
-desktop/.metadata/
-desktop/.settings/
-desktop/.project
-desktop/.classpath
-desktop/.gradle/
-desktop/build/
+Desktop/**/bin/
+Desktop/**/target/
+Desktop/**/.metadata/
+Desktop/**/.settings/
+Desktop/**/.project
+Desktop/**/.classpath
+Desktop/**/.gradle/
+Desktop/**/build/
 *.class
 
 # ---------- Binarios ----------
@@ -34,14 +32,14 @@ desktop/build/
 *.aab
 *.exe
 *.jar
-!tools/**/*.jar
+!Tools/**/*.jar
 
 # ---------- Datos locales y bases de datos ----------
 *.db
 *.sqlite
 *.sqlite3
 *.db-journal
-test-data/real/
+Test-Data/Real/
 
 # ---------- Logs y temporales ----------
 *.log
@@ -50,5 +48,5 @@ test-data/real/
 ~$*
 *~
 
-# ---------- Documentos generados ----------
-docs/**/~$*
+# ---------- Documentos temporales ----------
+Docs/**/~$*
