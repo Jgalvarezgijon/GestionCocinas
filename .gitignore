@@ -31,39 +31,6 @@ desktop/build/
 
 # ---------- Binarios ----------
 *.apk
-*.aab# ---------- Sistema operativo ----------
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# ---------- Android Studio / Gradle ----------
-mobile/.gradle/
-mobile/build/
-mobile/local.properties
-mobile/.idea/
-mobile/*.iml
-mobile/captures/
-mobile/.externalNativeBuild/
-mobile/.cxx/
-mobile/app/build/
-mobile/app/release/
-*.jks
-*.keystore
-keystore.properties
-
-# ---------- Eclipse / Java / JavaFX ----------
-desktop/bin/
-desktop/target/
-desktop/.metadata/
-desktop/.settings/
-desktop/.project
-desktop/.classpath
-desktop/.gradle/
-desktop/build/
-*.class
-
-# ---------- Binarios ----------
-*.apk
 *.aab
 *.exe
 *.jar
@@ -80,26 +47,8 @@ test-data/real/
 *.log
 *.tmp
 *.bak
-~*
-
-# ---------- Documentos generados ----------
-docs/**/~$*
-*.exe
-*.jar
-!tools/**/*.jar
-
-# ---------- Datos locales y bases de datos ----------
-*.db
-*.sqlite
-*.sqlite3
-*.db-journal
-test-data/real/
-
-# ---------- Logs y temporales ----------
-*.log
-*.tmp
-*.bak
-~*
+~$*
+*~
 
 # ---------- Documentos generados ----------
 docs/**/~$*
