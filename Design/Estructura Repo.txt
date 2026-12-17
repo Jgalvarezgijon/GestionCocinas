@@ -1,0 +1,19 @@
+cocinas-proyecto/
+├─ README.md
+├─ .gitignore
+├─ docs/
+│  ├─ anteproyecto/        anteproyecto final en PDF y Word
+│  ├─ roadmap/             guía de trabajo y los 12 PDF de fases
+│  ├─ diseno/              requisitos, casos de uso, modelo de datos, reglas de sincronización, stock, decisiones
+│  ├─ memoria/             capítulos en borrador y versión final
+│  ├─ pruebas/             matriz de casos de prueba e informes
+│  └─ seguimiento/         feedback del anteproyecto, incidencias, decisiones
+├─ design/                 archivos fuente de .drawio y bocetos (fotos o escaneos)
+├─ shared/
+│  ├─ schema.sql           esquema único de la base de datos, usado por móvil y escritorio
+│  ├─ sync-api.md          contrato de sincronización: rutas, formato JSON y ejemplos
+│  └─ samples/             JSON de ejemplo
+├─ mobile/                 proyecto de Android Studio
+├─ desktop/                proyecto JavaFX
+├─ test-data/              albaranes de muestra anonimizados, códigos de barras de prueba, CSV
+└─ tools/                  scripts de copia de seguridad o exportación
